@@ -111,10 +111,13 @@
 
     p { margin: 0.75rem 0 0; }
 
-    .affiliation {
-      color: var(--muted);
-      margin: 0.35rem 0 1.05rem;
+    .affiliation,
+    .outside-lab,
+    #contact {
+      color: #000;
     }
+
+    .affiliation { margin: 0.35rem 0 1.05rem; }
 
     .muted { color: var(--muted); }
 
@@ -129,7 +132,10 @@
       font-size: 0.9375rem;
     }
 
-    .contact-links a { text-decoration: none; }
+    .contact-links a {
+      color: inherit;
+      text-decoration: none;
+    }
 
     .contact-icon {
       display: grid;
@@ -140,6 +146,8 @@
     }
 
     .contact-icon:hover { background: #edf2f6; }
+
+    .contact-icon img { filter: brightness(0); }
 
     @media (max-width: 38rem) {
       .page { display: block; }
@@ -172,7 +180,7 @@
       <p class="affiliation">Research Engineer · SciLifeLab, Uppsala University</p>
       <p>I build tools that bring tissue images and gene expression data together. In Sanja Vicković’s group, I use spatial transcriptomics and image analysis to study where cells are and how they’re organized in colorectal tumors and intestinal tissue.</p>
       <p>I studied computer science, chemistry, and philosophy at Arizona State University. Before joining Uppsala, I worked on colorectal cancer research at Columbia University’s Irving Institute for Cancer Dynamics and the New York Genome Center.</p>
-      <p class="muted">Outside the lab, I enjoy cooking, getting outdoors, playing sports, and training in mixed martial arts.</p>
+      <p class="outside-lab">Outside the lab, I enjoy cooking, getting outdoors, playing sports, and training in mixed martial arts.</p>
     </div>
 
     <section class="section" id="blog" aria-labelledby="blog-heading">
